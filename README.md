@@ -40,4 +40,50 @@
 <br>
 <img width="1057" height="603" alt="output4" src="5c.png" />
 
+<br>
+
+## Program 6a Output
+<img width="1057" height="603" alt="output4" src="program6a.png" />
+
+<br>
+
+## Program 6b Output
+<img width="1057" height="603" alt="output4" src="program6b.png" />
+
+<br>
+
+## Program 6c Output
+<img width="1057" height="603" alt="output4" src="program6c.png" />
+
+<br>
+
+## Program 7 Output
+<img width="1057" height="603" alt="output4" src="program7.png" />
+
+<br>
+
+## Program 8a Output
+<img width="1057" height="603" alt="output4" src="program8a.png" />
+
+<br>
+
+## Program 8b Output
+<img width="1057" height="603" alt="output4" src="program8.png" />
+
+<br>
+
+## Program 9 Output
+<img width="1057" height="603" alt="output4" src="program9.png" />
+
+<br>
+
+## Program 10 Output
+<img width="1057" height="603" alt="output4" src="program10.png" />
+
+
+
+
+
+
+
 
