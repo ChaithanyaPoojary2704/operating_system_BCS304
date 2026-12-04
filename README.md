@@ -31,5 +31,13 @@
 ## Program 4 Output
 <img width="1057" height="603" alt="output4" src="pro4os.png" />
 
+<br>
+
+## Program 5 Output
+<img width="1057" height="603" alt="output4" src="5a.png" />
+<br>
+<img width="1057" height="603" alt="output4" src="5b.png" />
+<br>
+<img width="1057" height="603" alt="output4" src="5c.png" />
 
 
